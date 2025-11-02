@@ -1,0 +1,41 @@
+
+.roboto{
+    font-family: "Roboto", sans-serif;
+}
+.open-sans{
+    font-family: "Open Sans", sans-serif;
+}
+
+
+ /* <!-- ===============counter starts=============== --> */
+
+.counter {
+    padding-top: 40px;
+    text-align: center;
+}
+
+.counter span {
+    font-weight: 400;
+    font-size: 90px;
+}
+
+.counter-1 span {
+color:#936df0;
+}
+
+.counter-2 span {
+color:#fd769f;
+}
+
+.counter-3 span {
+color:#49eeb4;
+}
+
+
+
+.counter p {
+    font-size: 18px;
+    padding: 0px 64px;
+    color: #878991;
+}
+ /* <!-- ===============counter ends=============== --> */
